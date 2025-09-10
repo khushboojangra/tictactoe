@@ -1,0 +1,122 @@
+body{
+    background-color: #ffc9c9;
+    text-align: center;
+}
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.container{
+    height: 70vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.3);
+    font-size: 8vmin;
+    color: purple;
+    font-style: italic;
+    cursor: pointer;
+}
+
+#reset-btn{
+    background-color: black;
+    color: white;
+    font-size: 1.3rem;
+    padding: 1rem;
+    border: none;
+    border-radius: 1rem;
+    font-style: italic;
+    cursor: pointer;
+}
+
+#new-btn {
+  padding: 1rem;
+  font-size: 1.25rem;
+  background-color: #191913;
+  color: #fff;
+  border-radius: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+#msg {
+  color: #ffffc7;
+  font-size: 5vmin;
+}
+
+.msg-container {
+  height: 100vmin;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.hide {
+  display: none;
+}
+
+
+.dark {
+    background-color: #7e4b8b;
+    color: #ffffff;
+}
+
+
+
+.dark #reset-btn,
+.dark #new-btn {
+    background-color: black;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.dark #msg {
+    color: #ffebff;
+}
+
+#mode-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.6rem 1rem;
+    font-size: 1rem;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    z-index: 1000;
+    font-style: italic;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.dark .box {
+    color: rgb(233, 22, 169); 
+}
+
+.dark,h1{
+    color: #191913;
+}
+
